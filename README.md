@@ -1,5 +1,21 @@
 # Dispatch Crew downloads
 
+## DropZone Dev tablet pilot
+
+**New tablet:** [Download the DropZone Dev starter APK](https://github.com/onpremdev/dispatch-crew-downloads/releases/download/dev-v0.3.21/dispatch-crew-dev-0.3.21-android.apk) for Android 9 or later. This is [Dev 0.3.21+51](https://github.com/onpremdev/dispatch-crew-downloads/releases/tag/dev-v0.3.21). It installs alongside the Company app and does not move your saved forms or photos. Keep the Company app and its data in place.
+
+**Already have DropZone Dev?** Open **App updates** and tap **Check for updates**. Save any open work before you install an offered update. Use **App updates** for future Dev releases. GitHub's **Latest** badge is not the Dev channel.
+
+### Check the tablet against live Dispatch
+
+1. With the tablet online, sign in with your authorized Dispatch Crew account. If the tablet remembers a different server, check the **HTTPS Dispatch server** in the sign-in screen's **Help**.
+2. In **My Work**, tap **Download work**. Select **Day** and **Today**. Clear any search and filters before comparing.
+3. Compare the crew, jobs, and scheduled dates with Dispatch for the same Eastern date. Reopen any ticket that was already open before the download. Cached work and visits marked **day not set** don't confirm a match for that day.
+
+## Company pilot reference
+
+If you already use the Company app, keep using that app's **App updates**. The original Company 0.2.2 download and instructions below are retained for reference. They are not for Dev tablets.
+
 [Download Dispatch Crew 0.2.2 for Android](https://github.com/onpremdev/dispatch-crew-downloads/releases/download/v0.2.2/dispatch-crew-0.2.2-android.apk) · [Release details](https://github.com/onpremdev/dispatch-crew-downloads/releases/tag/v0.2.2)
 
 Company pilot: Android 9 or later. This is a company-signed release APK; initial installation can be completed by your administrator over USB. The application source stays private. This repository publishes only APKs and public version information, never accounts, customer work or private signing keys.
