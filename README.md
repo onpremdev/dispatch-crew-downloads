@@ -6,7 +6,7 @@
 
 **Already have DropZone Dev?** Open **App updates** and tap **Check for updates**. Save any open work before you install an offered update. Use **App updates** for future Dev releases. GitHub's **Latest** badge is not the Dev channel.
 
-**If the app could not set up 30-day sign-in:** Turn off **Keep crew logged in for 30 days**. Enter your password again and tap **Sign in** while connected. The tablet still needs an authorized crew account and a successful work download. This does not set up offline sign-in. If the tablet needs 30-day sign-in, ask your Dispatch administrator to check the account's remembered devices. Keep the existing apps and saved work in place.
+**If the app could not set up 30-day sign-in:** For an online test on a new tablet, turn off **Keep crew logged in for 30 days**. Enter your password again, tap **Sign in** while connected, then download work with your authorized crew account. On a tablet that already has offline sign-in, a successful online-only sign-in replaces that tablet's saved offline sign-in. Drafts, photos, and queued work stay in the app. If the tablet still needs offline sign-in, use a different authorized tablet for the live check or ask Dispatch Admin to check remembered devices first.
 
 ### Check the tablet against live Dispatch
 
