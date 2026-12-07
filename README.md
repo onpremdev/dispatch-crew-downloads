@@ -10,9 +10,9 @@
 
 ### Check the tablet against live Dispatch
 
-1. Keep the tablet online and sign in with your authorized Dispatch Crew account. If the tablet remembers a different server, check the **HTTPS Dispatch server** in the sign-in screen's **Help**.
+1. Keep the tablet online. On the sign-in screen, open **Help** and scroll to **HTTPS Dispatch server**. Confirm it is `https://dispatch.onpremservices.com:8443`. If a different address is saved, clear any typed password before replacing the address. Close **Help** and sign in with the local Dispatch username and password assigned to you.
 2. In **My Work**, tap **Download work**. Wait for the download to finish without an error. Select **Day** and **Today**, then clear any search and filters.
-3. Open **Work info**. Check that **Dispatch work checked** shows a time from this test and **Source** says **Verified for this snapshot**. If **Work info** is missing or the app reports unverified or retained work, report **schedule not verified**. A contact time alone does not confirm a live schedule.
+3. Open **Work info**. Check that **Dispatch work checked** shows a time from this test and **Source** starts with **Verified for this snapshot**. This verifies the download, not a separate check of the scheduling provider. If **Work info** is missing or the app reports unverified or retained work, report **schedule not verified**. A contact time alone does not confirm a live schedule.
 4. Compare the crew and each dated visit with Dispatch for the same Eastern date. Reopen any ticket that was open before the download. Leave out visits marked **Day not set**. Record a zero-visit match only if both the verified tablet download and Dispatch show zero dated visits.
 
 Send the test owner one private result. Include the tablet label, app build, Eastern test date and time, expected and displayed crew, **Source** message, and both dated-visit counts. Say whether the visits matched, differed, or were not verified. If sign-in or download fails, name the step and send the exact on-screen error instead of counts. Do not send passwords, ticket IDs, customer details, or screenshots that show them.
