@@ -8,6 +8,8 @@
 
 **If the app could not set up 30-day sign-in:** For an online test on a new tablet, turn off **Keep crew logged in for 30 days**. Enter your password again, tap **Sign in** while connected, then download work with your authorized crew account. On a tablet that already has offline sign-in, a successful online-only sign-in replaces that tablet's saved offline sign-in. Drafts, photos, and queued work stay in the app. If the tablet still needs offline sign-in, use a different authorized tablet for the live check or ask Dispatch Admin to check remembered devices first.
 
+**After Dispatch changes your assigned crew:** Sign in again to open the new crew. Drafts, photos and queued work from the previous crew stay on the tablet, but they do not appear in the new crew. Do not uninstall or clear app data to get them back. Ask Dispatch Admin how to finish old work if you no longer have access to the previous crew.
+
 ### Check the tablet against live Dispatch
 
 1. Keep the tablet online. On the sign-in screen, open **Help** and scroll to **HTTPS Dispatch server**. Confirm it is `https://dispatch.onpremservices.com:8443`. If a different address is saved, clear any typed password before replacing the address. Close **Help** and sign in with the local Dispatch username and password assigned to you.
