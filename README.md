@@ -4,7 +4,7 @@
 
 **New tablet:** [Download the DropZone Dev starter APK](https://github.com/onpremdev/dispatch-crew-downloads/releases/download/dev-v0.3.21/dispatch-crew-dev-0.3.21-android.apk) for Android 9 or later. This is [Dev 0.3.21+51](https://github.com/onpremdev/dispatch-crew-downloads/releases/tag/dev-v0.3.21). It installs alongside the Company app and does not move your saved forms or photos. Keep the Company app and its data in place.
 
-**Already have DropZone Dev?** Open **App updates** and tap **Check for updates**. Save any open work before you install an offered update. Use **App updates** for future Dev releases. GitHub's **Latest** badge is not the Dev channel.
+**Already have DropZone Dev?** Tap the **App updates** icon at the top of the app. You can open it from the sign-in screen too. Read the **Installed** version and build before reporting a problem. Tap **Check for updates** to look for a newer Dev build. Save any open work before you install an update. GitHub's **Latest** badge is not the Dev channel.
 
 **If sign-in or the first work download fails, check the crew assignment.** Ask Dispatch Admin to verify that the existing account is enabled, has the Crew role, and is assigned to the intended active crew in the correct organization. Dispatch can accept a password before the account has a crew assignment. If the account is not assigned, turning off 30-day sign-in won't give it work access. Ask Admin to confirm the assignment before retrying.
 
