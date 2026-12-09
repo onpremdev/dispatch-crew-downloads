@@ -2,10 +2,13 @@
 
 ## Install or update a test tablet
 
-**Use DropZone Dev 2 for pre-launch tablet testing.** On Android 9 or later, [download the signed Dev 2 starter APK, 0.3.26+56](https://github.com/onpremdev/dispatch-crew-downloads/releases/download/dev2-v0.3.26/dispatch-crew-dev2-0.3.26-android.apk). Open the file to install, then open the icon labeled **DropZone Dev 2**.
+**Installing Dev 2?** [Download DropZone Dev 2 build 64 for Android](https://github.com/onpremdev/dispatch-crew-downloads/releases/download/dev2-v0.3.34/dispatch-crew-dev2-0.3.34-android.apk). You need Android 9 or later. If your tablet allows manual installs, open the APK to install it, then open **DropZone Dev 2**. For a newer build, choose the newest **DropZone Dev 2** entry in the [release list](https://github.com/onpremdev/dispatch-crew-downloads/releases) and download its Android APK.
 
-- **Seeing build 39, build 51, or the old DropZone or DropZone Dev icon?** Install Dev 2 from the link above. It installs alongside the old apps. Do not uninstall them or clear their data. They keep their own drafts and photos and cannot receive a Dev 2 update.
-- **Already using DropZone Dev 2?** Open **App updates** and tap **Check for updates**. The channel should be **dev-pilot-v2**. When a newer build is ready, tap **Install update** and confirm in Android. If prompted, allow installs from **DropZone Dev 2**, return to the app, and tap **Install update** again. Use the build number shown in the app, not GitHub's **Latest** badge.
+- **Using Company build 39 or the original Dev build 51?** Install Dev 2 alongside it. Those apps do not receive Dev 2 updates. Leave them installed so their drafts and photos stay accessible.
+- **Already using Dev 2?** Open **App updates** and tap **Check for updates**. The channel should be **dev-pilot-v2**. When the download is ready, tap **Install update** and confirm in Android. If Android offers an app-specific install permission and your tablet allows it, grant it to **DropZone Dev 2** only, then return and tap **Install update** again.
+- **Using a managed tablet that blocks installs?** Ask your device administrator to push the signed Dev 2 APK through Headwind. Don't try to install it over USB or change device policy. Start with one test tablet and confirm the installed build in **App updates** before assigning it to more tablets.
+
+Use the build number shown in the app. GitHub's **Latest** badge can refer to a different release channel.
 
 ## Check sign-in, crew, and today's work
 
