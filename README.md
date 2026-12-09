@@ -22,6 +22,8 @@ Before a live test, ask Dispatch Admin to confirm your account is enabled and as
 
 4. In Dispatch, open **Calendar** for the same crew and Eastern date. Compare the dated visits, not the Queue total. One ticket can have more than one visit. Leave out **Day not set** and closed-ticket history. Reopen any ticket that was open before the download. If either side has unverified coverage, report the visible match or difference as partial. Report a confirmed zero only if both sides show zero dated visits with verified coverage.
 
+   If Calendar includes visits created directly in Dispatch that are missing on the tablet, report those separately. Do not count the comparison as a match. If you cannot tell the source of a visit, report the comparison as partial. This is separate from whether sign-in and work download succeeded.
+
 If sign-in or the first download fails, ask Dispatch Admin to verify the Crew role and assignment. Dispatch can accept a password before the account has a crew assignment. If the assignment is correct but 30-day setup still fails, clear **Keep crew logged in for 30 days** and sign in while connected. A successful online-only sign-in replaces the saved offline sign-in setup in this app.
 
 Send the test owner a private result. List installation, sign-in, work download, and Calendar comparison separately. Include the tablet label, installed build, Eastern time, and the expected and displayed crew. Include **Source**, **Snapshot expires**, and each dated-visit count if available. If sign-in or download failed, name the step and report the exact on-screen error instead of counts. Do not send passwords, ticket IDs, or customer details.
