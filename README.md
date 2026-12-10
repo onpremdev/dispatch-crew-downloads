@@ -2,7 +2,7 @@
 
 ## Install or update a test tablet
 
-**Installing Dev 2?** [Download DropZone Dev 2 build 83 for Android](https://github.com/onpremdev/dispatch-crew-downloads/releases/download/dev2-v0.3.53/dispatch-crew-dev2-0.3.53-android.apk). You need Android 9 or later. If your tablet allows manual installs, open the APK to install it, then open **DropZone Dev 2**. For a newer build, choose the newest **DropZone Dev 2** entry in the [release list](https://github.com/onpremdev/dispatch-crew-downloads/releases) and download its Android APK.
+**Installing Dev 2?** [Download DropZone Dev 2 build 84 for Android](https://github.com/onpremdev/dispatch-crew-downloads/releases/download/dev2-v0.3.54/dispatch-crew-dev2-0.3.54-android.apk). You need Android 9 or later. If your tablet allows manual installs, open the APK to install it, then open **DropZone Dev 2**. For a newer build, choose the newest **DropZone Dev 2** entry in the [release list](https://github.com/onpremdev/dispatch-crew-downloads/releases) and download its Android APK.
 
 - **Using Company build 39 or the original Dev build 51?** Install Dev 2 alongside it. Those apps do not receive Dev 2 updates. Leave them installed so their drafts and photos stay accessible.
 - **Already using Dev 2 on a tablet that allows app installs?** Open **App updates** and tap **Check for updates**. The channel should be **dev-pilot-v2**. When the download is ready, tap **Install update** and confirm in Android. If Android offers an app-specific install permission and your tablet allows it, grant it to **DropZone Dev 2** only, then return and tap **Install update** again.
